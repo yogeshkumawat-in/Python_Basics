@@ -13,7 +13,7 @@ else:
         if Age < 18:
             print("Your ticket price is 8$")
         elif Age >=19:
-            print("Your ticket price is 12$")
+            print("  Your ticket price is 12$  ")
 
     
 
