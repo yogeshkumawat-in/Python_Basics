@@ -5,4 +5,4 @@ elif condition == "snowy" or "Snowy":
     print("Make a snow man")
 elif condition == "sunny" or "Sunny":
     print("Go for a walk")
-print("Thank you user ")
+print("*****Thank you user***** ")

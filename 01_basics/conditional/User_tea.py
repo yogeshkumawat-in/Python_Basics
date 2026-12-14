@@ -4,7 +4,7 @@ while True:
         print("User found")
     else:
         print("user unavailable")
-        print("Thank you user ")
+        print("*****Thank you user***** ")
     break
 
 def calculate(c):
