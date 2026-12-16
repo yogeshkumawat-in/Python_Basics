@@ -6,7 +6,7 @@ def timer(func):
         start = time.time()
         result = func(*args,**kwargs)
         end = time.time()
-        print(f"{func.__name__} ran in {end-start} Secs")
+        print(f"{func.__name__} ran in {end-start} Secs !")
         return result
     return wrapper
 
